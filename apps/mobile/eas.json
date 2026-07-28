@@ -1,0 +1,55 @@
+{
+  "cli": {
+    "version": ">= 12.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_DEFAULT_CLUB_SLUG": "demo"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_DEFAULT_CLUB_SLUG": "demo"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "env": {
+        "EXPO_PUBLIC_DEFAULT_CLUB_SLUG": "demo"
+      }
+    },
+    "demo-preview": {
+      "extends": "preview",
+      "env": {
+        "TENANT_SLUG": "demo",
+        "TENANT_APP_NAME": "Demo Club",
+        "TENANT_BUNDLE_ID": "com.example.democlub.dev",
+        "TENANT_APP_SCHEME": "democlub",
+        "TENANT_PRIMARY": "#2563EB",
+        "TENANT_SPLASH_BG": "#2563EB",
+        "EXPO_PUBLIC_DEFAULT_CLUB_SLUG": "demo"
+      }
+    },
+    "demo-production": {
+      "extends": "production",
+      "env": {
+        "TENANT_SLUG": "demo",
+        "TENANT_APP_NAME": "Demo Club",
+        "TENANT_BUNDLE_ID": "com.example.democlub",
+        "TENANT_APP_SCHEME": "democlub",
+        "TENANT_PRIMARY": "#2563EB",
+        "TENANT_SPLASH_BG": "#2563EB",
+        "EXPO_PUBLIC_DEFAULT_CLUB_SLUG": "demo"
+      }
+    }
+  },
+  "submit": {
+    "production": {},
+    "demo-production": {}
+  }
+}

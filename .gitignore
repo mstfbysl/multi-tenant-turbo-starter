@@ -1,0 +1,78 @@
+# Dependencies
+node_modules/
+**/node_modules/
+.pnpm-store/
+
+# Turbo
+.turbo/
+**/.turbo/
+
+# Build outputs
+dist/
+**/dist/
+build/
+**/build/
+.next/
+**/.next/
+out/
+**/out/
+
+# TypeScript
+*.tsbuildinfo
+**/*.tsbuildinfo
+
+# Environment
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing
+coverage/
+**/coverage/
+
+# Expo / React Native
+.expo/
+**/.expo/
+web-build/
+**/web-build/
+expo-env.d.ts
+
+# Native mobile
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Metro
+.metro-health-check*
+
+# Prisma
+*.db
+*.db-journal
+
+# Accidental compiled artifacts in source trees
+packages/types/src/**/*.js
+packages/types/src/**/*.js.map
+packages/types/src/**/*.d.ts
+packages/types/src/**/*.d.ts.map
+!packages/types/src/**/*.ts

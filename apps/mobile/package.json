@@ -1,0 +1,39 @@
+{
+  "name": "mobile",
+  "version": "0.0.1",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "dev": "expo start",
+    "build": "tsc --noEmit",
+    "start": "expo start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "eas-build-post-install": "pnpm --filter @mts/types build"
+  },
+  "dependencies": {
+    "@mts/types": "workspace:*",
+    "@tanstack/react-query": "^5.100.14",
+    "expo": "~54.0.35",
+    "expo-build-properties": "~1.0.10",
+    "expo-constants": "~18.0.13",
+    "expo-linking": "~8.0.12",
+    "expo-router": "~6.0.24",
+    "expo-secure-store": "^15.0.8",
+    "expo-splash-screen": "~31.0.13",
+    "expo-status-bar": "~3.0.9",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-safe-area-context": "5.6.2",
+    "react-native-screens": "~4.16.0",
+    "zod": "^3.25.51"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.27.4",
+    "@mts/eslint-config": "workspace:*",
+    "@mts/typescript-config": "workspace:*",
+    "@types/react": "~19.1.17",
+    "eslint": "^9.28.0",
+    "typescript": "~5.9.3"
+  }
+}

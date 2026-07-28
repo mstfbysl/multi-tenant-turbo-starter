@@ -1,0 +1,31 @@
+{
+  "name": "admin",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3000",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 3000",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@mts/types": "workspace:*",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-router-dom": "^7.1.1",
+    "zod": "^3.25.51"
+  },
+  "devDependencies": {
+    "@mts/eslint-config": "workspace:*",
+    "@mts/typescript-config": "workspace:*",
+    "@types/node": "^22.15.30",
+    "@types/react": "~19.1.17",
+    "@types/react-dom": "~19.1.6",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.28.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.0.7"
+  }
+}
